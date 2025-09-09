@@ -1,0 +1,7 @@
+Method,Improvement
+Original Method,1.000000
+Array Method,0.755170
+Flattened Vector Method,1.252677
+Optimised (pointers) Flattened Vector Method,2.900395
+Optimised (pointers + hoisting) Flattened Vector Method,3.465840
+Optimised (pointers + hoisting + unroll) Flattened Vector Method,3.748599
